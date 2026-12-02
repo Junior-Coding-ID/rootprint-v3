@@ -1,8 +1,8 @@
 # ROOTPRINT — Every bed remembers: 6 crops, 3 seasons, Water Sweep and crop rotation. Fill the Day 12 Harvest Festival crate before the season turns.
 
-[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint-v3/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint-v3/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete gardening game for the [Best Gardening Game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200) on make.fun. Turn-based, no real-time timer. 18 days, 3 seasons (Spring 1–6, Summer 7–12, Autumn 13–18), 8 beds, 6 crops.
 
