@@ -1,0 +1,144 @@
+--- D1 ---
+  D1 end: day=2 coins=30 | B1:radish 1/2 m75 f72 last=- | B2:radish 1/2 m75 f72 last=- | B3:radish 1/2 m30 f72 last=- | B4:empty m30 f90 last=- | B5:pea 1/3 m75 f68 last=- | B6:pea 1/3 m75 f68 last=- | B7:pea 1/3 m75 f68 last=- | B8:empty m30 f90 last=-
+  PASS D1 B0 Rad 1/2 75/72
+  PASS D1 B2 Rad 1/2 30/72
+  PASS D1 B4 Pea 1/3 75/68
+--- D2 ---
+  D2 end: day=3 coins=25 | B1:radish 2/2 m55 f64 last=- | B2:radish 2/2 m55 f64 last=- | B3:radish 2/2 m55 f64 last=- | B4:pea 1/3 m55 f78 last=- | B5:pea 2/3 m55 f56 last=- | B6:pea 2/3 m55 f56 last=- | B7:pea 2/3 m55 f56 last=- | B8:empty m10 f100 last=-
+  PASS D2 coins 25
+  PASS D2 B0,B1,B2 Rad RIPE
+  PASS D2 B3 Pea 1/3 55/78
+  PASS D2 B4 Pea 2/3 55/56
+  PASS D2 B7 empty 10/100
+--- D3 ---
+  D3 end: day=4 coins=36 | B1:pea 1/3 m80 f52 last=Root | B2:pea 1/3 m80 f52 last=Root | B3:empty m35 f74 last=Root | B4:pea 2/3 m80 f66 last=- | B5:pea 3/3 m35 f44 last=- | B6:pea 3/3 m35 f44 last=- | B7:pea 3/3 m80 f44 last=- | B8:radish 1/2 m35 f92 last=-
+  PASS D3 coins 36
+  PASS D3 B0 Pea 1/3 80/52
+  PASS D3 B3 Pea 2/3 80/66
+  PASS D3 B4 Pea 3/3 RIPE 35/44
+  PASS D3 B7 Rad 1/2 35/92
+--- D4 ---
+  D4 end: day=5 coins=54 | B1:pea 2/3 m60 f40 last=Root | B2:pea 2/3 m60 f40 last=Root | B3:empty m15 f84 last=Root | B4:pea 3/3 m60 f54 last=- | B5:radish 1/2 m60 f54 last=Legume | B6:radish 1/2 m60 f54 last=Legume | B7:pea 3/3 m80 f44 last=- | B8:radish 2/2 m60 f84 last=-
+  PASS D4 coins 54
+  PASS D4 B0 Pea 2/3 60/40
+  PASS D4 B2 empty 15/84 (cracked dry)
+  PASS D4 B3 Pea 3/3 RIPE 60/54
+  PASS D4 B4 Rad 1/2 60/54
+  PASS D4 B7 Rad 2/2 RIPE 60/84
+  NOTE D4 B6 moisture actual=80 (Gemini table says 60; B6 is ripe, immaterial)
+--- D5 (shot-01 garden) ---
+  GARDEN CLONE: day=5 coins=54 crate=0 sweepsLeft=2 planted=7 | B1:pea 2/3 m60 f40 last=Root | B2:pea 2/3 m60 f40 last=Root | B3:empty m15 f84 last=Root | B4:pea 3/3 m60 f54 last=- | B5:radish 1/2 m100 f54 last=Legume | B6:radish 1/2 m100 f54 last=Legume | B7:pea 3/3 m80 f44 last=- | B8:radish 2/2 m60 f84 last=-
+  PASS garden day 5
+  PASS garden crate 0
+  PASS garden coins 54
+  PASS garden sweepsLeft 2
+  PASS garden 7 planted beds
+  PASS garden B2 empty moisture<40
+  PASS garden >=3 growth stages
+  D5 end: day=6 coins=54 | B1:pea 3/3 m40 f28 last=Root | B2:pea 3/3 m40 f28 last=Root | B3:empty m40 f94 last=Root | B4:empty m80 f82 last=Legume | B5:radish 2/2 m80 f46 last=Legume | B6:radish 2/2 m80 f46 last=Legume | B7:empty m80 f72 last=Legume | B8:empty m80 f94 last=Root
+  PASS D5 B0 Pea 3/3 RIPE 40/28
+  PASS D5 B2 empty 40/94
+  PASS D5 B4 Rad 2/2 RIPE 80/46
+--- D6 ---
+  D6 end: day=7 coins=225 basket radish=2 | B1:empty m65 f56 last=Legume | B2:empty m65 f56 last=Legume | B3:empty m65 f100 last=Root | B4:empty m80 f92 last=Legume | B5:empty m80 f56 last=Root | B6:empty m80 f56 last=Root | B7:empty m60 f82 last=Legume | B8:empty m60 f100 last=Root
+  PASS D6 coins 225
+  PASS D6 2 radish left in basket
+  PASS D6 compost intact 3
+--- D7 ---
+  D7 end: day=8 coins=200 | B1:basil 1/2 m75 f48 last=Legume | B2:basil 1/2 m75 f48 last=Legume | B3:tomato 1/3 m75 f88 last=Root | B4:sunflower 1/4 m75 f76 last=Legume | B5:empty m55 f66 last=Root | B6:empty m55 f66 last=Root | B7:empty m75 f92 last=Legume | B8:sunflower 1/4 m75 f84 last=Root
+  PASS D7 coins 200
+  PASS D7 B0 Basil 1/2 75/48
+  PASS D7 B2 Tomato 1/3 75/88
+  PASS D7 B3 Sun 1/4 75/76
+--- D8 ---
+  D8 end: day=9 coins=193 | B1:basil 2/2 m50 f40 last=Legume | B2:basil 2/2 m50 f40 last=Legume | B3:tomato 2/3 m75 f76 last=Root | B4:sunflower 2/4 m75 f60 last=Legume | B5:empty m75 f76 last=Root | B6:empty m75 f76 last=Root | B7:sunflower 1/4 m75 f76 last=Legume | B8:sunflower 2/4 m75 f68 last=Root
+  PASS D8 coins 193
+  PASS D8 B0 Basil 2/2 RIPE 50/40
+  PASS D8 B6 Sun 1/4 75/76
+--- D9 ---
+  D9 end: day=10 coins=178 crate=4 | B1:tomato 1/3 m70 f58 last=Leaf | B2:empty m70 f50 last=Leaf | B3:tomato 3/3 m75 f64 last=Root | B4:sunflower 3/4 m75 f44 last=Legume | B5:basil 1/2 m50 f68 last=Root | B6:sunflower 1/4 m50 f60 last=Root | B7:sunflower 2/4 m75 f60 last=Legume | B8:sunflower 3/4 m75 f52 last=Root
+  PASS D9 coins 178
+  PASS D9 crate 4/9
+  PASS D9 compost 2 left
+  PASS D9 B0 Tomato 1/3 70/58
+  PASS D9 B4 Basil 1/2 50/68
+  PASS D9 B7 Sun 3/4 75/52
+--- D10 ---
+  D10 end: day=11 coins=172 crate=7 | B1:tomato 2/3 m75 f46 last=Leaf | B2:basil 1/2 m75 f36 last=Leaf | B3:empty m50 f74 last=Fruit | B4:sunflower 4/4 m50 f28 last=Legume | B5:basil 2/2 m25 f60 last=Root | B6:sunflower 2/4 m25 f44 last=Root | B7:sunflower 3/4 m75 f44 last=Legume | B8:sunflower 4/4 m75 f36 last=Root
+  PASS D10 coins 172
+  PASS D10 crate 7/9
+  PASS D10 B1 Basil 1/2 75/36 (penalty)
+  PASS D10 B4 Basil 2/2 RIPE 25/60 dry
+  PASS D10 B5 Sun 2/4 25/44 dry
+--- D11 (shot-02 soil) ---
+  SOIL CLONE: day=11 coins=172 crate=7 sweepsLeft=3 planted=7 | B1:tomato 2/3 m75 f46 last=Leaf | B2:basil 1/2 m75 f36 last=Leaf | B3:empty m50 f74 last=Fruit | B4:sunflower 4/4 m50 f28 last=Legume | B5:basil 2/2 m25 f60 last=Root | B6:sunflower 2/4 m25 f44 last=Root | B7:sunflower 3/4 m75 f44 last=Legume | B8:sunflower 4/4 m75 f36 last=Root
+  PASS soil day 11
+  PASS soil crate 7
+  PASS soil coins 172
+  PASS soil sweepsLeft 3
+  PASS soil 7 planted beds
+  PASS soil B4,B5 dry m=25
+  D11 end: day=12 coins=172 | B1:tomato 3/3 m75 f34 last=Leaf | B2:basil 2/2 m75 f22 last=Leaf | B3:empty m70 f84 last=Fruit | B4:sunflower 4/4 m70 f28 last=Legume | B5:basil 2/2 m45 f60 last=Root | B6:sunflower 3/4 m45 f28 last=Root | B7:sunflower 4/4 m50 f28 last=Legume | B8:sunflower 4/4 m50 f36 last=Root
+  PASS D11 B0 Tomato 3/3 RIPE 75/34
+  PASS D11 B1 Basil 2/2 RIPE 75/22
+  PASS D11 B5 Sun 3/4 45/28
+--- D12 (shot-03 festival) ---
+  FESTIVAL CLONE: day=12 coins=232 crate=9 crateDone=true trophy=true planted=6 | B1:tomato 3/3 m75 f34 last=Leaf | B2:basil 2/2 m75 f22 last=Leaf | B3:empty m70 f84 last=Fruit | B4:empty m70 f28 last=Flower | B5:basil 2/2 m45 f60 last=Root | B6:sunflower 3/4 m45 f28 last=Root | B7:sunflower 4/4 m50 f28 last=Legume | B8:sunflower 4/4 m50 f36 last=Root
+  PASS festival day 12
+  PASS festival crate 9
+  PASS festival crateDone
+  PASS festival trophy
+  PASS festival coins 232
+  PASS festival 6 planted beds
+  D12 end: day=13 coins=335 compost=1 | B1:empty m75 f44 last=Fruit | B2:empty m75 f32 last=Leaf | B3:empty m45 f94 last=Fruit | B4:empty m45 f38 last=Flower | B5:empty m65 f70 last=Leaf | B6:empty m65 f12 last=Flower | B7:empty m70 f68 last=Flower | B8:empty m70 f46 last=Flower
+  PASS D12 coins 335
+  PASS D12 compost 1 left
+  PASS D12 B5 withered Sunflower (wither-tick: grew 3/4->4/4 then withered, f=12)
+  PASS D12 B6 70/68
+--- D13 ---
+  D13 end: day=14 coins=243 compost=3 | B1:empty m55 f54 last=Fruit | B2:empty m55 f72 last=Leaf | B3:empty m70 f100 last=Fruit | B4:empty m70 f48 last=Flower | B5:pumpkin 1/4 m80 f84 last=Leaf | B6:empty m80 f22 last=Flower | B7:pumpkin 1/4 m80 f82 last=Flower | B8:pumpkin 1/4 m80 f60 last=Flower
+  PASS D13 coins 243
+  PASS D13 compost 3 left
+  PASS D13 B4 Pmp 1/4 80/84
+  PASS D13 B6 Pmp 1/4 80/82
+  PASS D13 B7 Pmp 1/4 80/60
+  PASS D13 B1 empty 55/72
+--- D14 ---
+  D14 end: day=15 coins=243 compost=1 | B1:empty m80 f64 last=Fruit | B2:pumpkin 1/4 m80 f84 last=Leaf | B3:empty m80 f100 last=Fruit | B4:pumpkin 1/4 m80 f62 last=Flower | B5:pumpkin 2/4 m60 f68 last=Leaf | B6:empty m60 f32 last=Flower | B7:pumpkin 2/4 m80 f66 last=Flower | B8:pumpkin 2/4 m80 f44 last=Flower
+  PASS D14 compost 1 left
+  PASS D14 B1 Pmp 1/4 80/84
+  PASS D14 B3 Pmp 1/4 80/62
+  PASS D14 B4 Pmp 2/4 60/68
+--- D15 ---
+  D15 end: day=16 coins=243 compost=0 | B1:empty m60 f74 last=Fruit | B2:pumpkin 2/4 m60 f68 last=Leaf | B3:empty m60 f100 last=Fruit | B4:pumpkin 2/4 m60 f46 last=Flower | B5:pumpkin 3/4 m80 f52 last=Leaf | B6:pumpkin 1/4 m80 f46 last=Flower | B7:pumpkin 3/4 m60 f50 last=Flower | B8:pumpkin 3/4 m60 f28 last=Flower
+  PASS D15 compost 0 left
+  PASS D15 B5 Pmp 1/4 80/46 (corrected: wither-tick cascade)
+  PASS D15 B4 Pmp 3/4 80/52
+  PASS D15 B7 Pmp 3/4 60/28
+--- D16 ---
+  D16 end: day=17 coins=243 | B1:empty m40 f84 last=Fruit | B2:pumpkin 3/4 m40 f52 last=Leaf | B3:pumpkin 1/4 m80 f78 last=Fruit | B4:pumpkin 3/4 m80 f30 last=Flower | B5:pumpkin 4/4 m60 f36 last=Leaf | B6:pumpkin 2/4 m60 f30 last=Flower | B7:pumpkin 4/4 m80 f34 last=Flower | B8:pumpkin 4/4 m80 f12 last=Flower
+  PASS D16 B2 Pmp 1/4 80/78 (Rootprint penalty)
+  PASS D16 B4 Pmp 4/4 RIPE 60/36
+  PASS D16 B6 Pmp 4/4 RIPE 80/34
+  PASS D16 B7 Pmp 4/4 RIPE 80/12
+  PASS D16 B1 Pmp 3/4 40/52
+  PASS D16 B3 Pmp 3/4 80/30
+  PASS D16 B5 Pmp 2/4 60/30 (corrected cascade)
+--- D17 (shot-04 autumn) ---
+  AUTUMN CLONE: day=17 coins=243 crate=9 crateDone=true trophy=true planted=7 | B1:empty m40 f84 last=Fruit | B2:pumpkin 3/4 m40 f52 last=Leaf | B3:pumpkin 1/4 m80 f78 last=Fruit | B4:pumpkin 3/4 m80 f30 last=Flower | B5:pumpkin 4/4 m60 f36 last=Leaf | B6:pumpkin 2/4 m60 f30 last=Flower | B7:pumpkin 4/4 m80 f34 last=Flower | B8:pumpkin 4/4 m80 f12 last=Flower
+  PASS autumn day 17
+  PASS autumn coins 243
+  PASS autumn crateDone + trophy
+  PASS autumn 7 planted beds
+  PASS autumn exactly 3 ripe pumpkins
+  PASS autumn ripe at B4,B6,B7 0-indexed (idx 4,6,7 = screen BED 5,7,8)
+  PASS autumn staged B1 3/4, B3 3/4, B5 2/4, B2 1/4
+  PASS autumn B0 empty
+--- D17-18 optional finish (CORRECTED) ---
+  PASS D17 end coins 315 (321 - 6 compost)
+  D18 end: day=19 over=true coins=367 finalScore=425
+  PASS D18 coins 367
+  PASS final score 425 (367 + 8 basket + 40 + 10)
+  PASS campaign over
+
+=== REPLAY RESULT: 0 FAILURES, 0 BLOCKED TICKS ===
