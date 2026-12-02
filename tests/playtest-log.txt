@@ -1,0 +1,70 @@
+G3 — all six crops plant / grow / harvest:
+  PASS radish seed bought
+  PASS radish plants in Spring
+  PASS radish matures in 2 ticks
+  PASS radish harvests 2
+  PASS pea seed bought
+  PASS pea plants in Spring
+  PASS pea matures in 3 ticks
+  PASS pea harvests 3
+  PASS basil seed bought
+  PASS basil plants in Summer
+  PASS basil matures in 2 ticks
+  PASS basil harvests 2
+  PASS tomato seed bought
+  PASS tomato plants in Summer
+  PASS tomato matures in 3 ticks
+  PASS tomato harvests 3
+  PASS sunflower seed bought
+  PASS sunflower plants in Summer
+  PASS sunflower matures in 4 ticks
+  PASS sunflower harvests 2
+  PASS pumpkin seed bought
+  PASS pumpkin plants in Autumn
+  PASS pumpkin matures in 4 ticks
+  PASS pumpkin harvests 2
+G4 — sim persistence:
+  PASS sweep adds +45 moisture
+  PASS growth tick consumes fertility
+  PASS evaporation applies
+  PASS rootprint +6 same-family tick cost
+  PASS compost +30 fertility
+  PASS empty bed +10 fertility
+G5 — season turn kills out-of-season crops:
+  PASS pea alive at end of Spring
+  PASS pea withered at Summer turn
+  PASS season is Summer on Day 7
+G6 — festival playtest (crate 9/9 before End Day 12, v1.2 line):
+  PASS festival crate reached 9/9
+  PASS crate completed by Day 12
+  PASS reward paid (+60 coins, trophy)
+  PASS shot garden checkpoint exists (Day 5)
+  PASS shot soil checkpoint exists (Day 11 morning)
+  PASS shot festival checkpoint exists (9/9)
+  Day 5 garden: crate 0/9, coins 54, day 5
+  Festival: crate 9/9, coins 232, trophy true, day 12
+  PASS garden checkpoint is Day 5, crate 0/9, coins 54, 7 beds
+  PASS garden checkpoint B2 empty + dry (moisture<40)
+  PASS garden checkpoint >=3 growth stages
+  PASS soil checkpoint is Day 11, crate 7/9, coins 172, 7 beds
+  PASS soil checkpoint shows ripe Sunflower waiting
+  PASS soil checkpoint B4 dry (moisture<40)
+  PASS festival checkpoint is Day 12, crate 9/9, coins 232, trophy, 6 beds
+  events: bed 7: Sunflower grew to 4/4 | bed 8: Sunflower is ripe and waiting (4/4) | TODAY is the Harvest Festival — deliver the crate before End Day! | bed 6: Sunflower grew to 4/4 | bed 6: Sunflower WITHERED — Summer is over, Sunflower only lives in Summer | Autumn begins! Pumpkin is the last crop standing.
+G7 — 18-day campaign to final evaluation (v1.2 finish):
+  PASS autumn shot is Day 17
+  PASS autumn shot crate 9/9 + trophy, coins 243, 7 beds
+  PASS exactly 3 pumpkins ripe on Day 17 (beds idx 4,6,7)
+  PASS 4 staged pumpkins (growths 1,2,3,3)
+  PASS Day-17-end coins 315 (321 - 6 compost)
+  PASS campaign ends after Day 18
+  PASS final coins 367
+  PASS final score 425 (367 + 8 basket + 40 + 10)
+  Final: day 19, coins 367, score 425, trophy true, sweeps used 42/54
+Determinism — two festival runs:
+  PASS festival line byte-identical across runs
+  PASS shot garden deterministic
+  PASS shot soil deterministic
+  PASS shot festival deterministic
+  PASS shot autumn deterministic
+ALL PLAYTESTS PASS

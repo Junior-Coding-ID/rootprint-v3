@@ -1,0 +1,31 @@
+G1 — offline (no network references):
+  PASS no external URLs loaded by game/
+G2 — cover completeness (manual visual + state check):
+  PASS cover state: Spring Day 5
+  PASS cover state: crate 0/9 (festival still ahead)
+  PASS cover state: >=6 beds planted
+  PASS cover state: beds at several growth stages
+  PASS cover state: coins + sweeps are numbers
+  PASS soil state: Summer Day 11, crate 7/9
+  (visual: beds + Mara + watering can + seed/harvest bar + season calendar — see screenshots/01-living-garden.png)
+G10 — screenshot integrity (4 PNG, 1280x800, <=256 KiB):
+  PASS exactly 4 screenshots
+  PASS 01-living-garden.png: PNG 1280x800 <=256KiB
+    01-living-garden.png: 215012 bytes, sha256 01e2a2f3bab2f845…
+  PASS 02-soil-remembers.png: PNG 1280x800 <=256KiB
+    02-soil-remembers.png: 222417 bytes, sha256 0ce2d0be52b06bbe…
+  PASS 03-festival-complete.png: PNG 1280x800 <=256KiB
+    03-festival-complete.png: 227020 bytes, sha256 75fa0ca8a291c9ee…
+  PASS 04-autumn-rootprint.png: PNG 1280x800 <=256KiB
+    04-autumn-rootprint.png: 211435 bytes, sha256 a5ce78829c9a6651…
+G11 — determinism (2x main.ts byte-identical):
+  PASS same file list in both runs
+  PASS every file byte-identical across runs
+G12 — compliance (dossier valid, caps, no rmSync):
+  PASS main.ts never rmSyncs the output dir
+  PASS dossier.json exists in out-a
+  PASS dossier <= 1.5 MiB
+  PASS game/ within caps (11 files, 70276 bytes)
+  PASS vendor/makefun-game.ts untouched (matches kit)
+  PASS LICENSE carries SPDX MIT line
+ALL GATES PASS
